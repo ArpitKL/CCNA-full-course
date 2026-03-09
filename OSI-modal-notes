@@ -1,0 +1,149 @@
+# 🌐 OSI Model (Open Systems Interconnection)
+
+The **OSI Model** is a conceptual framework used to understand how networking communication works between different systems.
+It was developed by the **International Organization for Standardization (ISO)** to standardize network communication.
+The OSI model divides networking into **7 layers**, where each layer performs a specific function in data communication.
+
+---
+
+# 📚 7 Layers of OSI Model
+
+## 1. Application Layer
+The Application Layer is the **topmost layer** of the OSI Model and interacts directly with the user.
+It provides network services to applications such as web browsers, email clients, and file transfer programs.
+
+### Examples
+* HTTP
+* FTP
+* SMTP
+* DNS
+
+### Function
+* Allows users to access network services
+* Interface between application software and network
+
+---
+
+## 2. Presentation Layer
+The Presentation Layer is responsible for **data formatting and translation**.
+It ensures that data sent from one system can be understood by another system.
+
+### Functions
+* Data encryption
+* Data decryption
+* Data compression
+* Data format conversion
+
+Example: SSL encryption used in secure websites.
+
+---
+
+## 3. Session Layer
+The Session Layer manages communication sessions between devices.
+It is responsible for **starting, maintaining, and ending communication sessions**.
+
+### Functions
+* Session establishment
+* Session maintenance
+* Session termination
+
+Example: Video calls or remote login sessions.
+
+---
+
+## 4. Transport Layer
+The Transport Layer provides **end-to-end communication** between devices.
+It ensures that data is delivered **reliably and in the correct order**.
+
+### Protocols
+* TCP (Transmission Control Protocol)
+* UDP (User Datagram Protocol)
+
+### Functions
+* Data segmentation
+* Flow control
+* Error recovery
+
+---
+
+## 5. Network Layer
+The Network Layer is responsible for **routing data packets between networks**.
+It determines the best path for data to travel from source to destination.
+
+### Examples
+* IP Address
+* Router
+
+### Functions
+* Logical addressing
+* Routing
+* Packet forwarding
+
+---
+
+## 6. Data Link Layer
+The Data Link Layer ensures **error-free transfer of data** between two directly connected nodes.
+It uses **MAC addresses** to identify devices on the network.
+
+### Functions
+* Framing
+* Error detection
+* Physical addressing
+
+Example: Switch operates at this layer.
+
+---
+
+## 7. Physical Layer
+The Physical Layer is the **lowest layer** of the OSI Model.
+It is responsible for transmitting raw bits over physical media like cables and wireless signals.
+
+### Examples
+* Ethernet cables
+* Network interface cards
+* Hubs
+
+### Functions
+* Bit transmission
+* Signal encoding
+* Hardware communication
+
+---
+
+# 📦 Data Encapsulation Process
+When data is transmitted across the network, each layer adds its own information.
+Application → Data
+Transport → Segment
+Network → Packet
+Data Link → Frame
+Physical → Bits
+
+---
+
+# 🎯 Importance of OSI Model
+* Helps understand how networks operate
+* Standardizes communication protocols
+* Useful for troubleshooting network issues
+* Important concept for networking and cloud computing
+
+---
+
+# 🧠 OSI Model Mnemonic
+To remember the OSI layers from top to bottom:
+
+**All People Seem To Need Data Processing**
+Application
+Presentation
+Session
+Transport
+Network
+Data Link
+Physical
+
+---
+
+# 👨‍💻 Author
+
+Arpit Shakya
+
+Learning Linux, Networking, AWS Cloud & DevOps.
